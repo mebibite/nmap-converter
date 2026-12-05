@@ -1,0 +1,5 @@
+# Top-level dependencies. Regenerate requirements.txt after editing:
+#   pip-compile --generate-hashes --allow-unsafe --output-file=requirements.txt requirements.in
+python-libnmap
+XlsxWriter
+defusedxml

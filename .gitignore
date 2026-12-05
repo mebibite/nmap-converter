@@ -1,0 +1,10 @@
+# Generated reports and real scan data: never commit these
+*.xlsx
+*.xml
+!testfiles/*.xml
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/

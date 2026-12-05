@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # Detects requirements.in + the pip-compile generated requirements.txt and
+  # regenerates it with hashes, using the options in its header comment.
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Only propose releases that have been public for at least 3 days.
+    cooldown:
+      default-days: 3
+    groups:
+      python-dependencies:
+        patterns:
+          - "*"
