@@ -252,6 +252,10 @@ def main(reports, workbook):
     workbook.close()
 
 
+def create_workbook(path):
+    return Workbook(path, WORKBOOK_OPTIONS)
+
+
 def load_report(path):
     try:
         return NmapParser.parse_fromfile(path)
@@ -286,5 +290,5 @@ if __name__ == "__main__":
         parsed.basename = os.path.basename(path)
         reports.append(parsed)
 
-    workbook = Workbook(args.output, WORKBOOK_OPTIONS)
+    workbook = create_workbook(args.output)
     main(reports, workbook)
